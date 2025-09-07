@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G. Tharun | IoT Engineer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f7f9;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      padding: 60px 0;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease-out;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #4facfe;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .skill {
+      background: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      font-weight: bold;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .skill:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+    }
+    .project h3 {
+      color: #4facfe;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #4facfe;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .show {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>G. Tharun</h1>
+    <p>IoT Engineer | Final Year Student | Innovator</p>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am an enthusiastic and innovative final-year IoT engineering student with a passion for developing smart solutions that connect the physical and digital worlds. My expertise spans IoT device integration, automation systems, and cloud-based dashboards.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills">
+      <div class="skill">IoT & Embedded Systems</div>
+      <div class="skill">Arduino, Raspberry Pi, ESP32</div>
+      <div class="skill">Python</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Node.js</div>
+      <div class="skill">HTML & CSS</div>
+      <div class="skill">MongoDB</div>
+      <div class="skill">Power BI</div>
+      <div class="skill">ServiceNow</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Vehicle/Object Content Scanner</h3>
+        <p>Designed a device to scan vehicles or objects to detect and display items inside using RFID tags, load sensors, and cloud integration.</p>
+      </div>
+      <div class="project">
+        <h3>Smart Home Automation System</h3>
+        <p>Created an IoT-based system to control home appliances via voice commands and mobile application.</p>
+      </div>
+      <div class="project">
+        <h3>Secure Login System</h3>
+        <p>Built a secure authentication system using Node.js and MongoDB with hashed passwords and session management.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>📧 <a href="mailto:your.email@example.com">your.email@example.com</a> | 🌐 <a href="#">LinkedIn</a> | 💻 <a href="#">GitHub</a></p>
+    <p>&copy; 2025 G. Tharun</p>
+  </footer>
+
+  <script>
+    // Reveal sections on scroll
+    const sections = document.querySelectorAll("section");
+    window.addEventListener("scroll", () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(section => {
+        const boxTop = section.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) {
+          section.classList.add("show");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
